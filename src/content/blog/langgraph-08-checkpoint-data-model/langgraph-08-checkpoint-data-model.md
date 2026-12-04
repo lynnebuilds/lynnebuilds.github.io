@@ -1,5 +1,5 @@
 ---
-title: 'LangGraph 源码学习：持久化层基石——Checkpoint 与 CheckpointTuple 全拆解'
+title: 'LangGraph 源码学习08：持久化层基石——Checkpoint 与 CheckpointTuple 全拆解'
 description: '深入 langgraph-checkpoint 核心源码，逐字段拆解 Checkpoint、CheckpointMetadata、CheckpointTuple 的内存结构，以及 create_checkpoint 快照生成全过程。'
 publishDate: '2026-11-30 16:00:00'
 tags:
