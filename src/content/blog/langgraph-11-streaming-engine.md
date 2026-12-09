@@ -1,6 +1,6 @@
 ---
 title: 'LangGraph 源码学习11：流式输出引擎——StreamModes 与跨层 Token 透传'
-description: '深入 pregel/main.py、_messages.py、_io.py 与 config.py 源码，拆解 SyncQueue + get_waiter 实时唤醒机制、多种 stream_mode 的触发时机、StreamMessagesHandler 跨层截获 Token 流，以及 DuplexStream 子图流汇聚。'
+description: '深入 pregel 流式引擎源码，拆解 SyncQueue + get_waiter 实时唤醒、五大 stream_mode 触发时机、StreamMessagesHandler 跨层截获 Token 流及 DuplexStream 子图汇聚。'
 publishDate: '2026-12-09 20:00:00'
 tags:
   - AI Agent
