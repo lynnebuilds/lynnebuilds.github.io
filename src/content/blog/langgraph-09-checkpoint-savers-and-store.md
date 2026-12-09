@@ -12,7 +12,7 @@ category: 源码学习
 
 ## 1. 引言：从内存数据结构到真实落盘
 
-在上一篇中，我们拆解了 `Checkpoint`、`CheckpointMetadata` 与 `CheckpointTuple` 的内存数据结构。但真正把 Agent 推向生产环境时，数据落盘层的工程细节才刚开始浮现：
+在上一篇中，我拆解了 `Checkpoint`、`CheckpointMetadata` 与 `CheckpointTuple` 的内存数据结构。但真正把 Agent 推向生产环境时，数据落盘层的工程细节才刚开始浮现：
 
 - 同样是实现 `BaseCheckpointSaver`，为什么 `SqliteSaver` 只建了 **2 张表**，而 `PostgresSaver` 却拆出了 **3 张表**（多出一张 `checkpoint_blobs`）？
 - 在 `checkpoint_writes` 表里，为什么普通节点输出遇到主键冲突时选择直接忽略（`DO NOTHING`），而异常和中断记录却要强制覆盖（`DO UPDATE`）？

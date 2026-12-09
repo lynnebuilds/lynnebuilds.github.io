@@ -12,7 +12,7 @@ category: 源码学习
 
 ## 1. 引言：Agent 如何实现“暂停等人类”和“读档重来”？
 
-在前两篇拆解完 `Checkpoint` 数据模型与存储引擎后，我们终于可以来看建立在持久化层之上的两项杀手级能力：**人机交互（Human-in-the-loop，`interrupt()`）**与**时间旅行（Time Travel）**。
+在前两篇拆解完 `Checkpoint` 数据模型与存储引擎后，这篇继续往上看建立在持久化层之上的两项杀手级能力：**人机交互（Human-in-the-loop，`interrupt()`）**与**时间旅行（Time Travel）**。
 
 在实际用这两项能力开发复杂 Agent 时，经常会碰到几个问题：
 - 在普通 Python 函数里调用一次 `answer = interrupt("是否批准转账？")`，代码既没有 `yield` 也没有 `await`，它是怎么把整张图“冻结”住，等几小时后用户点确认再拿到 `answer` 继续往下跑的？
